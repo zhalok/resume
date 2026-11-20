@@ -4,6 +4,18 @@ def apply_bold_markers(text):
     """Convert **text** markers to \\textbf{text} in LaTeX."""
     return re.sub(r'\*\*(.+?)\*\*', r'\\textbf{\1}', text)
 
+def escape_latex(text):
+    """Escape LaTeX special characters and normalize typographic unicode."""
+    text = (text or "").replace("\u2019", "'").replace("\u2018", "'") \
+        .replace("\u201c", '"').replace("\u201d", '"') \
+        .replace("\u2013", "--").replace("\u2014", "---").replace("\u2026", "...")
+    for ch, rep in [("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"),
+                    ("$", r"\$"), ("#", r"\#"), ("_", r"\_"),
+                    ("{", r"\{"), ("}", r"\}"), ("~", r"\textasciitilde{}"),
+                    ("^", r"\textasciicircum{}")]:
+        text = text.replace(ch, rep)
+    return text
+
 def get_section_renderers(data, latex):
     """
     Returns a dictionary mapping section names to their render functions.
@@ -51,7 +63,7 @@ def get_section_renderers(data, latex):
     def render_projects():
         projects = data.get("projects", [])
         if projects:
-            latex.append(r"\section*{Pet Projects}")
+            latex.append(r"\section*{Projects}")
             for proj in projects:
                 if "show" in proj and proj["show"] == False:
                     continue
@@ -61,14 +73,13 @@ def get_section_renderers(data, latex):
                 proj_contributions = proj.get("contributions","")
 
                 # Project name
-                latex.append(r"\textbf{%s}\\" % proj_name)
-
+                latex.append(r"\textbf{%s}\\" % escape_latex(proj_name))
                 # if proj_desc:
                 #     latex.append(r"\textit{%s}\\" % proj_desc)
 
-                # Project URL if available
-                if proj_url:
-                    latex.append(r"\textit{%s}" % proj_url)
+                # # Project URL if available
+                # if proj_url:
+                #     latex.append(r"\textit{%s}" % proj_url)
 
                 if proj_contributions:
                         latex.append(r"\begin{itemize}")
@@ -147,6 +158,22 @@ def get_section_renderers(data, latex):
                     latex.append(r"\end{itemize}")
             latex.append(r"\vspace{2pt}")
 
+    def render_blogs():
+        blogs = data.get("blogs", [])
+        if blogs:
+            latex.append(r"\section*{Blogs}")
+            for blog in blogs:
+                if "show" in blog and blog["show"] == False:
+                    continue
+                latex.append(r"\textbf{%s}\\" % escape_latex(blog.get("title", "")))
+                link = blog.get("link", "")
+                if link:
+                    latex.append(r"\small \url{%s}\\" % link)
+                summary = blog.get("summary", "")
+                if summary:
+                    latex.append(r"\textit{%s}\\" % escape_latex(summary))
+            latex.append(r"\vspace{2pt}")
+
     def render_education():
         edu = data.get("education", [])
         if edu:
@@ -168,6 +195,7 @@ def get_section_renderers(data, latex):
         "projects": render_projects,
         "certificates": render_certificates,
         "publications": render_publications,
+        "blogs": render_blogs,
         "education": render_education
     }
 

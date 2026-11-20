@@ -1,5 +1,5 @@
 {
-  "fields_to_show": ["skills", "education", "certificates", "work", "projects"],
+  "fields_to_show": ["projects", "work", "blogs", "certificates"],
   "fields_to_show_portfolio": [
     "summary",
     "skills",
@@ -37,7 +37,9 @@
         "Identified slow query shapes from MongoDB profiler",
         "Optimized MongoDB query performance by **41 percent** using covered atlas search index scan",
         "Reduced network content download time by **66 percent** with default query projection",
-        "Enhanced read performance by keeping data denormalized and used event driven approach to update denomralized fields"
+        "Enhanced read performance by keeping data denormalized and used event driven approach to update denomralized fields",
+        "Denormalized collections for read efficiency and updated denormalized data from CDC events",
+        "Built internal tools for tracing and testing"
       ]
     },
     {
@@ -46,11 +48,12 @@
       "startDate": "2024-10-01",
       "endDate": "2025-10-31",
       "highlights": [
-        "Managed DynamoDB and Opensearch services",
+        "Fixed race condition between microservices in optimistic approach",
+        "Synced OpenSearch index with DynamoDB writes using CDC + Lambda + SQS",
         "Mitigated and fixed root causes of b2b and b2c database inconsistencies",
+        "Fixed sync issues between distributed data sources",
         "Fixed legacy data inconsistencies in production",
-        "Resolved data migration issues",
-        "Fixed legacy data wipe out"
+        "Recovered production legacy data wipe out during migration"
       ]
     },
     {
@@ -60,7 +63,6 @@
       "startDate": "2023-10-01",
       "endDate": "2025-02-01",
       "highlights": [
-        "Architected and built a scalable REST API with **NestJS**",
         "Decoupled heavy workloads from the main request cycle using asynchronous **RabbitMQ** consumers, improving resource efficiency",
         "Optimized load performance using a hybrid lazy-loading and preloading strategy",
         "Acted as a technical advisor in stakeholder discussions, bridging engineering constraints with business goals",
@@ -150,6 +152,7 @@
     },
     {
       "title": "System Design Storytelling Part-1: The Journey of OSI Model",
+      "show":false,
       "summary": "Welcome to the System Design Storytelling series, in this series we will talk about different concepts of fundamental computer science by explaining a simple story. In todays episode we will explain how the communication protocols came into existence. So let’s get started ->",
       "link": "https://medium.com/python-in-plain-english/why-single-thread-over-multithread-cb3eae04ab4f"
     }

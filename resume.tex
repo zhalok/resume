@@ -1,0 +1,109 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\geometry{margin=0.8in}
+\pagenumbering{gobble}
+\titleformat{\section}{\large\bfseries\color{blue!70!black}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.5em}
+\begin{document}
+
+\begin{center}
+\Large \textbf{Zhalok Rahman}\\[3pt]
+\normalsize Software Engineer 2 at Datatree Technology\\[2pt]
+\small rahmanzhalok@gmail.com \\phone 01716922067\\[2pt]
+\small LinkedIn: https://www.linkedin.com/in/zhalok-rahman\\[2pt]
+\small Github: https://github.com/zhalok\\[2pt]
+\small Video Introduction: https://www.loom.com/share/c5ab46a4737244edafd9f052555767a1\\[2pt]
+\end{center}
+\section*{Projects}
+\textbf{MongoDB vs PostgreSQL benchmarking for storing documents}\\
+\begin{itemize}
+\item Built prometheus scrapper for exporting performance metrics and storage footprints for MongoDB and PostgreSQL
+\item Simulated high concurrency and observed the metrics under high stress
+\item Benchmark results: https://bit.ly/4dbwS4h
+\item Github: https://bit.ly/3TYSpGZ
+\end{itemize}
+\small Tech: \small{Golang}, \small{JavaScript}, \small{Docker}, \small{PostgreSQL}, \small{MongoDB}, \small{Prometheus}, \small{Grafana}, \small{Loki}, \small{Promtail}\\
+\textbf{PostgreSPECTOR}\\
+\begin{itemize}
+\item Built prometheus scrapper for exporting postgres internal metrics like average query time, CPU usage, heap usage etc.
+\item Built grafana dashboard for visualizing prometheus metrics
+\item Simulated stress using pgbench
+\item Demo: https://youtu.be/w2OCn0X3bRw
+\item Github: https://bit.ly/4y8AFXX
+\end{itemize}
+\small Tech: \small{Golang}, \small{Prometheus}, \small{Grafana}, \small{PostgreSQL}, \small{Loki}, \small{Promtail}, \small{Docker}\\
+\textbf{Obstainer}\\
+\begin{itemize}
+\item Built Golang based prometheus scrapper for capturing container metrics from cgroup
+\item Extracted docker logs using promtail and pushed to loki
+\item Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source
+\item Demo: https://youtu.be/sifxPdFs2AE
+\item Github: https://bit.ly/4y8AL1L
+\end{itemize}
+\small Tech: \small{Golang}, \small{Grafana}, \small{Prometheus}, \small{Docker}, \small{Loki}, \small{Promtail}\\
+\textbf{Sync vs Async I/O Bechmarking for In-Memory Data Store}\\
+\begin{itemize}
+\item Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)
+\item Collected CPU usage, Memory usage, Network usage using cAdvisor
+\item Benchmark results: https://bit.ly/3V6UUr9
+\item Github: https://bit.ly/4xMsr7q
+\end{itemize}
+\small Tech: \small{Python}, \small{Socket}, \small{System Calls}, \small{Docker}\\
+\vspace{2pt}
+\section*{Experience}
+\textbf{Kinetik Healthcare} \hfill \textit{Software Engineer 2}\\
+\textit{2025-04-01 -- Present}
+\begin{itemize}
+\item Identified slow query shapes from MongoDB profiler
+\item Optimized MongoDB query performance by \textbf{41 percent} using covered atlas search index scan
+\item Reduced network content download time by \textbf{66 percent} with default query projection
+\item Enhanced read performance by keeping data denormalized and used event driven approach to update denomralized fields
+\item Denormalized collections for read efficiency and updated denormalized data from CDC events
+\item Built internal tools for tracing and testing
+\end{itemize}
+\textbf{PropertyFinder} \hfill \textit{Software Engineer}\\
+\textit{2024-10-01 -- 2025-10-31}
+\begin{itemize}
+\item Fixed race condition between microservices in optimistic approach
+\item Synced OpenSearch index with DynamoDB writes using CDC + Lambda + SQS
+\item Mitigated and fixed root causes of b2b and b2c database inconsistencies
+\item Fixed sync issues between distributed data sources
+\item Fixed legacy data inconsistencies in production
+\item Recovered production legacy data wipe out during migration
+\end{itemize}
+\vspace{2pt}
+\section*{Blogs}
+\textbf{PostgreSQL vs MongoDB For Document Storage}\\
+\small \url{https://medium.com/@zhalokrahman007/postgresql-vs-mongodb-for-document-storage-93711bebab3c}\\
+\textit{So there is a typical decision of using NoSQL document based databases like MongoDB when it comes to schema flexibility. But PostgreSQL also gives us the support for storing documents in its specially designed JSONB type column. So which one to choose for document storage?}\\
+\textbf{System Design Myth Breaker Part-1: Indexing May Not Always Be Enough}\\
+\small \url{https://medium.com/beyond-localhost/system-design-myth-breaker-indexing-may-not-always-be-enough-28c3b353f51a}\\
+\textit{Designing database query for range scan is probably one of the most difficult things while building an efficient and scalable system. But wait can't we just add an index to make our queries faster? Well yeah but no....?}\\
+\textbf{Why Single Threaded Non-blocking Event Driven I/O over Multi-threading?}\\
+\small \url{https://medium.com/python-in-plain-english/why-single-thread-over-multithread-cb3eae04ab4f}\\
+\textit{We often hear that node js is single threaded non-blocking event driven architecture. But what is exactly the benifit of that?}\\
+\vspace{2pt}
+\section*{Certifications}
+\textbf{AWS Certified Cloud Practitioner}\\
+\small AWS\\
+\small https://www.credly.com/badges/201260d3-12e0-4d22-a49f-4e64d68b348e/\\
+\textit{Covered AWS core services and cloud concepts including EC2, S3, VPC, IAM, billing/pricing models, the shared responsibility model, and cloud architecture best practices}\\
+\textbf{Fundamentals of Database Engineering}\\
+\small Udemy\\
+\small https://www.udemy.com/certificate/UC-afe8cbda-1420-4cca-a833-aed013e7a6e2/\\
+\textit{Learned about ACID, Data organization, Indexing, Partitioning, Sharding, Concurrency control, Replication, Sharding, Paritioning etc}\\
+\textbf{MongoDB Query Optimization Techniques}\\
+\small MongoDB\\
+\small https://www.credly.com/badges/68a4e8c2-4325-41fe-9e5d-1363ddde2921/\\
+\textit{This digital credential validates your knowledge in optimizing query performance using indexing, query restructuring, and execution plans. It recognizes your understanding of identifying and resolving slow queries, as well as enhancing read and write operations.}\\
+\textbf{Optimizing MongoDB Performance with Tuning Tools}\\
+\small MongoDB\\
+\small https://www.credly.com/badges/e861b7b4-028a-47d4-aed6-7e586d4d95da\\
+\textit{This digital credential validates your knowledge in applying performance tuning techniques in MongoDB through profiling, slow query analysis, and system monitoring. It recognizes your understanding of analyzing query performance, optimizing indexes to improve query efficiency and reduce latency, and configuring cache utilization to enhance read efficiency and reduce database load, ensuring improved database performance at scale.}\\
+\vspace{2pt}
+\end{document}
