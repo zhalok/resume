@@ -252,51 +252,88 @@
       "name": "CI/CD (Github Actions, CodePipeline"
     }
   ],
-  "projects": [
+ "projects": [
     {
       "name": "MongoDB vs PostgreSQL benchmarking for storing documents",
-      "url": "https://github.com/zhalok/mongodb-bson-vs-postgres-jsonb-benchmarking",
-      "stack": ["Golang", "JavaScript"],
+      "description": "Benchmark harness comparing MongoDB BSON and PostgreSQL JSONB for document storage under concurrent load, with container and database-internal metrics.",
+      "stack": [
+        "Golang",
+        "JavaScript",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Promtail"
+      ],
       "show": true,
       "contributions": [
-        "Collected metrics for query execution time and storage footprints of MongoDB and PostgreSQL",
-        "Benchmarked between MongoDB and PostgreSQL at scale via load testing"
+        "Built prometheus scrapper for exporting performance metrics and storage footprints for MongoDB and PostgreSQL",
+        "Simulated high concurrency and observed the metrics under high stress",
+        "Benchmark results: https://bit.ly/4dbwS4h",
+        "Github: https://bit.ly/3TYSpGZ"
       ]
     },
     {
-      "name": "postgrespector",
-      "url": "https://github.com/zhalok/postgrespector",
-      "stack": ["PostgreSQL","Prometheus","Docker","Grafana"],
+      "name": "PostgreSPECTOR",
+      "description": "Observability toolkit for PostgreSQL that exposes execution stats and container metrics to Prometheus and Grafana, with logs shipped via Loki.",
+      "stack": [
+        "Golang",
+        "Prometheus",
+        "Grafana",
+        "PostgreSQL",
+        "Loki",
+        "Promtail",
+        "Docker"
+      ],
       "show": true,
       "contributions": [
-        "Extracting PostgreSQL metrics and container metrics via Prometheus exporter",
-        "Observed metrics under stress in Grafana"
+        "Built prometheus scrapper for exporting postgres internal metrics like average query time, CPU usage, heap usage etc.",
+        "Built grafana dashboard for visualizing prometheus metrics",
+        "Simulated stress using pgbench",
+        "Demo: https://youtu.be/w2OCn0X3bRw",
+        "Github: https://bit.ly/4y8AFXX"
       ]
     },
     {
       "name": "Obstainer",
-      "url": "https://github.com/zhalok/obstainer",
-      "stack": ["Golang"],
+      "description": "Lightweight container observability tool that reads metrics straight from cgroups and exposes them to Prometheus and Grafana.",
+      "stack": [
+        "Golang",
+        "Grafana",
+        "Prometheus",
+        "Docker",
+        "Loki",
+        "Promtail"
+      ],
       "show": true,
       "contributions": [
-        "Built prometheus scraper for extracting container metrics from cgroup",
-        "Visualized container metrics in grafana dashboard"
+        "Built Golang based prometheus scrapper for capturing container metrics from cgroup",
+        "Extracted docker logs using promtail and pushed to loki",
+        "Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source",
+        "Demo: https://youtu.be/sifxPdFs2AE",
+        "Github: https://bit.ly/4y8AL1L"
       ]
     },
     {
-      "name": "Data Stores Python",
-      "url": "https://github.com/zhalok/data-stores-python",
-      "stack": ["Python", "Socket", "System Calls"],
+      "name": "Sync vs Async I/O Bechmarking for In-Memory Data Store",
+      "description": "Experiments comparing TCP server I/O models (thread-per-connection, non-blocking, event-driven) under load.",
+      "stack": ["Python", "Socket", "System Calls", "Docker"],
+      "show": true,
       "contributions": [
-        "Compared between Single Threaded, Multi-threaded and Single-Threaded-Event-Driven architecture for in-memmory data store",
-        "Demo: https://bit.ly/3UFJfPx"
+        "Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)",
+        "Collected CPU usage, Memory usage, Network usage using cAdvisor",
+        "Benchmark results: https://bit.ly/3V6UUr9",
+        "Github: https://bit.ly/4xMsr7q"
       ]
     },
     {
       "name": "Remote Browser Control",
-      "show":false,
+      "description": "Remote-controlled Playwright browser session streamed to a React client over WebSocket.",
       "url": "https://github.com/zhalok/remote-browser-control",
       "stack": ["Playwright", "Python", "FastAPI", "WebSocket"],
+      "show": false,
       "contributions": [
         "Built FastAPI app for receiving commands for playwright to apply on browser session via websocket and emit current snapshot of the browser",
         "Created a front end app with react to render the remote browser session and also send commands via websocket",
@@ -305,16 +342,14 @@
     },
     {
       "name": "Go Http From Scratch System Calls",
-      "url": "https://github.com/zhalok/go-http-from-scratch-system-calls",
+      "show": false,
+      "description": "HTTP server implemented from raw sockets and system calls in Go, without the net/http package.",
       "stack": ["Golang", "Syscalls", "OSSignals", "Sockets"],
-      "contributions": [
-        "Built http protocol from sockets and systemcalls",
-        "Handled graceful connection closing by handling OS signals",
-        "Built HTTP request body parser using basic string libraries"
-      ]
+      "contributions": ["Github: https://bit.ly/4z6JOBb"]
     },
     {
       "name": "AI Product Search",
+      "description": "Semantic product search over CSV catalogs using SBERT embeddings, Qdrant and an async RabbitMQ indexing pipeline.",
       "url": "https://github.com/zhalok/ai-product-search",
       "stack": ["FastAPI", "VectorDB (Qdrant)", "RabbitMQ", "SBERT"],
       "show": false,
@@ -326,6 +361,7 @@
     },
     {
       "name": "Integration Gateway",
+      "description": "Go API that aggregates data from three sources through a channel-based async pipeline with retries.",
       "url": "https://github.com/zhalok/integration-gateway",
       "stack": ["Golang"],
       "show": false,
