@@ -1,5 +1,13 @@
 {
-  "fields_to_show": ["skills", "education", "work", "projects", "certificates"],
+  "fields_to_show": [
+    "skills",
+    "education",
+    "publications",
+    "work",
+    "certificates",
+    "blogs",
+    "projects"
+  ],
   "fields_to_show_portfolio": [
     "summary",
     "skills",
@@ -34,31 +42,12 @@
       "position": "Software Engineer 2",
       "startDate": "2025-04-01",
       "highlights": [
-        "Built realtime features with **Redis Pub/Sub** and **Websocket**",
-        "Migrated legacy **ExpressJS** service to **NestJS**",
-        "Architected async event driven solutions using **CDC Streams**, **Amazon SQS**, **Kafka**, **Redis streams**",
-    
-        "Managed **PostgreSQL** database in **Amazon RDS**",
-        "Improved **MongoDB** performance at scale",
-
-        "Containerized and deployed applications to **Amazon ECS**",
-        "Used **Amazon ECR** for managing container images",
-        "Provisioned AWS infrastructure as code using **CloudFormation**",
-        "Deployed static resources to **Amaazon Cloudfront**",
-        "Configured DNS in **Amazon Route 53**",
-        "Automated deployment with **Amazon Codepipeline**",
-
-        "Built **Grafana** dashboards for visualizing and aggregating metrics, logs and traces from multiple sources",
-        "Set alerts for detecting downtimes and failures upfront",
-        "Investigated incidents and fixed root causes based on **Logs traces and application event**",
-        "Built tools for internal testing and monitoring",
-
-        "Conducted load testing to ensure system reliability at scale before releasing to production",
-        "Writen unit tests to ensure code reliability",
-        "Automated build check, unit test check in continious integration pipeline",
-       
-        "Conducted spec driven development for AI assisted coding",
-        "Managed SDLC with isolated dev, stage and production environments"
+        "Architected end to end voice AI solution for US healthcare",
+        "Resolved incidents in production",
+        "Optimized MongoDB query performance",
+        "Refactored legacy codebase",
+        "Managed cloud infrastructure in AWS",
+        "Monitored production system metrics"
       ]
     },
     {
@@ -67,17 +56,10 @@
       "startDate": "2024-10-01",
       "endDate": "2025-10-31",
       "highlights": [
-        "Ensured reliability and performance of **Golang** based B2B platform",
-        "**Traced race conditions** between distributed services that was causing p1 incidents and confusing user experiences",
-        "Investigated and fixed root cause of critical production incidents using metrics, logs, and traces from **Grafana**",
-        "Conducted **Load Testing** and built dashboards to observe the performance of the entire system under high stress",
-        "Written scripts for data fix to mitigate incidents",
-        "Contributed to the modernization of B2B service, making architectural decisions and strategies for efficient migration",
-        "Written unit tests to ensure **80 percent coverage**",
-        "Designed asynchronous event-driven pipelines using **SQS** and **Kinesis Streams**",
-        "Configured alerts in **Grafana** with **Slack** integration for real-time notification on any potential incident",
-        "Co-ordinated with other teams in order to ensure seamless delivery",
-        "Used **Windsurf** for studying legacy codebases efficiently"
+        "Fixed critical production incidents",
+        "Decomposed legacy monolith to serverless microservice architecture",
+        "Migrated legacy MySQL database to DynamoDB",
+        "Managed infrastructure in AWS"
       ]
     },
     {
@@ -86,16 +68,10 @@
       "startDate": "2023-10-01",
       "endDate": "2025-02-01",
       "highlights": [
-        "Architected and built a scalable REST API with **NestJS**",
-        "Designed an AI generation pipeline using **LangChain** for structured prompt management and multi-step chaining",
-        "Integrated **Langfuse** for LLM observability, enabling cost tracking and performance tracing across model calls",
-        "Decoupled heavy workloads from the main request cycle using asynchronous **RabbitMQ** consumers, improving resource efficiency",
-        "Enhanced UX by implementing real-time streaming of AI-generated responses",
-        "Optimized load performance using a hybrid lazy-loading and preloading strategy",
-        "Acted as a technical advisor in stakeholder discussions, bridging engineering constraints with business goals",
-        "Mentored a team of 3 engineers on system architecture patterns and backend best practices",
-        "Managed self-hosted infrastructure on **AWS EC2** using **Coolify**, supporting **500+ active users**",
-        "Integrated **Stripe** to handle recurring billing, subscription lifecycle, and payment management"
+        "Architected end to end AI solution using **Langchain**",
+        "Consulted business stakeholders on technical decisions",
+        "Lead a small team of 3 members",
+        "Managed self hosted infrastructure in VPS"
       ]
     },
     {
@@ -137,8 +113,6 @@
   "publications": [
     {
       "name": "Optical Mark Recognition with Object Detection and Clustering",
-      "publisher": "2024 6th International Conference on Electrical Engineering and Information and Communication Technology (ICEEICT)",
-      "releaseDate": "May 2024",
       "url": "https://doi.org/10.1109/ICEEICT62016.2024.10534561",
       "contributions": [
         "Written scripts for generating synthetic training data",
@@ -150,10 +124,8 @@
     },
     {
       "name": "Detecting Communal Violence in Texts",
-      "publisher": "Association for Computational Linguistics",
-      "releaseDate": "May 2024",
       "url": "https://aclanthology.org/2023.banglalp-1.25/",
-      "show":false,
+      "show": true,
       "contributions": [
         "Curated and annotated a large-scale dataset of violence-related texts aggregated from multiple heterogeneous sources",
         "Benchmarked multiple pretrained BERT variants to identify the optimal backbone for communal violence detection",
@@ -188,7 +160,7 @@
       "name": "AWS Certified Cloud Practitioner",
       "url": "https://www.credly.com/badges/201260d3-12e0-4d22-a49f-4e64d68b348e",
       "issuer": "AWS",
-      "summary": "Deep dive on AWS services"
+      "summary": "Familiarity about AWS services"
     },
     {
       "name": "Optimizing MongoDB Performance with Tuning Tools",
@@ -200,27 +172,27 @@
     {
       "name": "Fundamentals of Operating Systems",
       "url": "https://www.udemy.com/certificate/UC-ff0d44a3-8917-40cd-aef9-a01e258aee49/",
-      "issuer": "Udemy",
-      "show": false,
+      "issuer": "Udemy (Hussein Hasser)",
+      "show": true,
       "summary": "Learned about Process structure, Memory managment, CPU cycles, I/O management"
     },
     {
       "name": "Fundamentals of Network Engineering",
       "url": "https://www.udemy.com/certificate/UC-0a49d23e-036a-4c80-ad5a-410ccb877ebb/",
-      "issuer": "Udemy",
+      "issuer": "Udemy (Hussein Hasser)",
       "summary": "Learned about under the hood mechanisms of network protocols"
     },
     {
       "name": "Fundamentals of Database Engineering",
-      "show":false,
+      "show": true,
       "url": "https://www.udemy.com/certificate/UC-afe8cbda-1420-4cca-a833-aed013e7a6e2/",
-      "issuer": "Udemy",
+      "issuer": "Udemy (Hussein Hasser)",
       "summary": "Learned about ACID, Data organization, Indexing, Partitioning, Sharding, Concurrency control, Replication, Sharding"
     },
     {
       "name": "Supervised Machine Learning: Regression and Classification",
       "url": "https://www.coursera.org/account/accomplishments/certificate/SZT92254XUUY",
-      "issuer": "Coursera",
+      "issuer": "Coursera (Andrew Ng)",
       "show": true,
       "summary": "Learned about foundational fundamental of regression and classification machine learning algorithms"
     },
@@ -255,16 +227,13 @@
       "name": "Redis (Cache, Pub/Sub, Streams)"
     },
     {
-      "name": "RabbitMQ"
-    },
-    {
-      "name": "WebSocket, SSE"
+      "name": "AWS"
     },
     {
       "name": "Docker"
     },
     {
-      "name": "AWS (ECS, CloudWatch, SQS, Kinesis, Lambda, OpenSearch, DynamoDB)"
+      "name": "Kubernetes"
     },
     {
       "name": "Grafana"
@@ -273,10 +242,13 @@
       "name": "Prometheus"
     },
     {
-      "name": "CI/CD (Github Actions, CodePipeline"
+      "name": "Opentelemetry"
+    },
+    {
+      "name": "Github Actions"
     }
   ],
-  "projects": [
+   "projects": [
     {
       "name": "MongoDB vs PostgreSQL benchmarking for storing documents",
       "description": "Benchmark harness comparing MongoDB BSON and PostgreSQL JSONB for document storage under concurrent load, with container and database-internal metrics.",
@@ -293,6 +265,8 @@
       ],
       "show": true,
       "contributions": [
+        "Built prometheus scrapper for exporting performance metrics and storage footprints for MongoDB and PostgreSQL",
+        "Simulated high concurrency and observed the metrics under high stress",
         "Benchmark results: https://bit.ly/4dbwS4h",
         "Github: https://bit.ly/3TYSpGZ"
       ]
@@ -311,6 +285,9 @@
       ],
       "show": true,
       "contributions": [
+        "Built prometheus scrapper for exporting postgres internal metrics like average query time, CPU usage, heap usage etc.",
+        "Built grafana dashboard for visualizing prometheus metrics",
+        "Simulated stress using pgbench",
         "Demo: https://youtu.be/w2OCn0X3bRw",
         "Github: https://bit.ly/4y8AFXX"
       ]
@@ -326,18 +303,23 @@
         "Loki",
         "Promtail"
       ],
-      "show": false,
+      "show": true,
       "contributions": [
+        "Built Golang based prometheus scrapper for capturing container metrics from cgroup",
+        "Extracted docker logs using promtail and pushed to loki",
+        "Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source",
         "Demo: https://youtu.be/sifxPdFs2AE",
         "Github: https://bit.ly/4y8AL1L"
       ]
     },
     {
-      "name": "Data Stores Python",
+      "name": "Sync vs Async I/O Bechmarking for In-Memory Data Store",
       "description": "Experiments comparing TCP server I/O models (thread-per-connection, non-blocking, event-driven) under load.",
       "stack": ["Python", "Socket", "System Calls", "Docker"],
-      "show": false,
+      "show": true,
       "contributions": [
+        "Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)",
+        "Collected CPU usage, Memory usage, Network usage using cAdvisor",
         "Benchmark results: https://bit.ly/3V6UUr9",
         "Github: https://bit.ly/4xMsr7q"
       ]
@@ -366,7 +348,7 @@
       "description": "Semantic product search over CSV catalogs using SBERT embeddings, Qdrant and an async RabbitMQ indexing pipeline.",
       "url": "https://github.com/zhalok/ai-product-search",
       "stack": ["FastAPI", "VectorDB (Qdrant)", "RabbitMQ", "SBERT"],
-      "show": true,
+      "show": false,
       "contributions": [
         "Built async vector indexing pipeline from csv file with RabbitMQ and Qdrant",
         "Built inferencing and searching pipeline with FastAPI",
@@ -378,7 +360,7 @@
       "description": "Go API that aggregates data from three sources through a channel-based async pipeline with retries.",
       "url": "https://github.com/zhalok/integration-gateway",
       "stack": ["Golang"],
-      "show": false,
+      "show": true,
       "contributions": [
         "Built a simple API endpoint that aggregates data from 3 different sources",
         "Implemented channel based async data aggregation pipeline with retry mechanism"
