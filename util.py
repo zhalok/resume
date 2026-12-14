@@ -70,16 +70,18 @@ def get_section_renderers(data, latex):
                 proj_name = proj.get("name", "")
                 proj_url = proj.get("url", "")
                 proj_stack = proj.get("stack","")
+                proj_desc = proj.get("description", "")
                 proj_contributions = proj.get("contributions","")
 
                 # Project name
-                latex.append(r"\textbf{%s}\\" % escape_latex(proj_name))
-                # if proj_desc:
-                #     latex.append(r"\textit{%s}\\" % proj_desc)
+                latex.append(r"\textbf{%s}\\" % proj_name)
 
-                # # Project URL if available
-                # if proj_url:
-                #     latex.append(r"\textit{%s}" % proj_url)
+                if proj_desc:
+                    latex.append(r"%s" % proj_desc)
+
+                # Project URL if available
+                if proj_url:
+                    latex.append(r"\textit{%s}" % proj_url)
 
                 if proj_contributions:
                         latex.append(r"\begin{itemize}")
@@ -100,7 +102,6 @@ def get_section_renderers(data, latex):
 
 
             latex.append(r"\vspace{2pt}")
-
     def render_certificates():
         certifications = data.get("certificates", [])
         if certifications:

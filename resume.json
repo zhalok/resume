@@ -1,5 +1,5 @@
 {
-  "fields_to_show": ["projects", "work", "blogs", "certificates"],
+  "fields_to_show": ["projects", "blogs", "work", "certificates"],
   "fields_to_show_portfolio": [
     "summary",
     "skills",
@@ -58,7 +58,7 @@
     },
     {
       "name": "Learnyx AI",
-      "show":false,
+      "show": false,
       "position": "Fullstack Engineer",
       "startDate": "2023-10-01",
       "endDate": "2025-02-01",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "show":false,
+      "show": false,
       "name": "Innovext IT",
       "position": "Fullstack Developer",
       "startDate": "2022-12-01",
@@ -145,14 +145,25 @@
       "summary": "Designing database query for range scan is probably one of the most difficult things while building an efficient and scalable system. But wait can’t we just add an index to make our queries faster? Well yeah but no….?",
       "link": "https://medium.com/beyond-localhost/system-design-myth-breaker-indexing-may-not-always-be-enough-28c3b353f51a"
     },
+     {
+      "title": "System Design Myth Breaker Part-2: MongoDB is ACID compliant",
+      "summary": "In system design books and interviews we often learn that SQL databases are ACID compliant and NoSQL databases ensures BASE properties. But in reality nothing is actually stopping any NoSQL database from being ACID compliant",
+      "link": "https://medium.com/@zhalokrahman007/system-design-myth-breaker-part-2-mongodb-is-acid-compliant-c9b2210bef1e"
+    },
+    {
+      "title": "System Design Myth Breaker Part-3: Databases Do Not Write Into Disk Immediately",
+      "summary": "There has been a common misconception between engineers that databases write the data into the disk immediately when they execute the insert or update operations. But the thing is, that would cause singificant inefficiencies.",
+      "link": "https://medium.com/@zhalokrahman007/system-design-myth-breaker-part-3-databases-do-not-write-into-disk-immediately-dcb4017d17c4"
+    },
     {
       "title": "Why Single Threaded Non-blocking Event Driven I/O over Multi-threading?",
       "summary": "We often hear that node js is single threaded non-blocking event driven architecture. But what is exactly the benifit of that?",
       "link": "https://medium.com/python-in-plain-english/why-single-thread-over-multithread-cb3eae04ab4f"
     },
+
     {
       "title": "System Design Storytelling Part-1: The Journey of OSI Model",
-      "show":false,
+      "show": false,
       "summary": "Welcome to the System Design Storytelling series, in this series we will talk about different concepts of fundamental computer science by explaining a simple story. In todays episode we will explain how the communication protocols came into existence. So let’s get started ->",
       "link": "https://medium.com/python-in-plain-english/why-single-thread-over-multithread-cb3eae04ab4f"
     }
@@ -167,7 +178,7 @@
     {
       "name": "Fundamentals of Database Engineering",
       "url": "https://www.udemy.com/certificate/UC-afe8cbda-1420-4cca-a833-aed013e7a6e2/",
-      "issuer": "Udemy",
+      "issuer": "Udemy (Hussein Nasser)",
       "summary": "Learned about ACID, Data organization, Indexing, Partitioning, Sharding, Concurrency control, Replication, Sharding, Paritioning etc"
     },
     {
@@ -186,7 +197,7 @@
       "name": "Fundamentals of Network Engineering",
       "url": "https://www.udemy.com/certificate/UC-0a49d23e-036a-4c80-ad5a-410ccb877ebb/",
       "issuer": "Udemy",
-      "show":false,
+      "show": false,
       "summary": "Learned about under the hood mechanisms of network protocols"
     },
     {
@@ -255,7 +266,29 @@
       "name": "CI/CD (Github Actions, CodePipeline"
     }
   ],
- "projects": [
+  "projects": [
+    {
+      "name": "PostgreSPECTOR",
+      "description": "Observability toolkit for PostgreSQL that exposes execution stats and container metrics to Prometheus and Grafana, with logs shipped via Loki.",
+      "stack": [
+        "Golang",
+        "Prometheus",
+        "Grafana",
+        "PostgreSQL",
+        "Loki",
+        "Promtail",
+        "Docker"
+      ],
+      "show": true,
+      "contributions": [
+        "Built prometheus scrapper for exporting postgres internal metrics like average query time, CPU usage, heap usage etc.",
+        "Built grafana dashboard for visualizing prometheus metrics",
+        "Installed pgfiledump for inspecting raw data files",
+        "Simulated stress using pgbench",
+        "Demo: https://youtu.be/w2OCn0X3bRw",
+        "Github: https://github.com/zhalok/PostgreSPECTOR"
+      ]
+    },
     {
       "name": "MongoDB vs PostgreSQL benchmarking for storing documents",
       "description": "Benchmark harness comparing MongoDB BSON and PostgreSQL JSONB for document storage under concurrent load, with container and database-internal metrics.",
@@ -274,31 +307,11 @@
       "contributions": [
         "Built prometheus scrapper for exporting performance metrics and storage footprints for MongoDB and PostgreSQL",
         "Simulated high concurrency and observed the metrics under high stress",
-        "Benchmark results: https://bit.ly/4dbwS4h",
-        "Github: https://bit.ly/3TYSpGZ"
+        "Benchmark results: https://medium.com/@zhalokrahman007/postgresql-vs-mongodb-for-document-storage-93711bebab3c",
+        "Github: https://github.com/zhalok/mongodb-bson-vs-postgres-jsonb-benchmarking"
       ]
     },
-    {
-      "name": "PostgreSPECTOR",
-      "description": "Observability toolkit for PostgreSQL that exposes execution stats and container metrics to Prometheus and Grafana, with logs shipped via Loki.",
-      "stack": [
-        "Golang",
-        "Prometheus",
-        "Grafana",
-        "PostgreSQL",
-        "Loki",
-        "Promtail",
-        "Docker"
-      ],
-      "show": true,
-      "contributions": [
-        "Built prometheus scrapper for exporting postgres internal metrics like average query time, CPU usage, heap usage etc.",
-        "Built grafana dashboard for visualizing prometheus metrics",
-        "Simulated stress using pgbench",
-        "Demo: https://youtu.be/w2OCn0X3bRw",
-        "Github: https://bit.ly/4y8AFXX"
-      ]
-    },
+
     {
       "name": "Obstainer",
       "description": "Lightweight container observability tool that reads metrics straight from cgroups and exposes them to Prometheus and Grafana.",
@@ -316,7 +329,7 @@
         "Extracted docker logs using promtail and pushed to loki",
         "Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source",
         "Demo: https://youtu.be/sifxPdFs2AE",
-        "Github: https://bit.ly/4y8AL1L"
+        "Github: https://github.com/zhalok/PostgreSPECTOR"
       ]
     },
     {
@@ -327,8 +340,8 @@
       "contributions": [
         "Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)",
         "Collected CPU usage, Memory usage, Network usage using cAdvisor",
-        "Benchmark results: https://bit.ly/3V6UUr9",
-        "Github: https://bit.ly/4xMsr7q"
+        "Benchmark results: https://python.plainenglish.io/why-single-thread-over-multithread-cb3eae04ab4f?gi=6f1e527bb169",
+        "Github: https://github.com/zhalok/data-stores-python"
       ]
     },
     {
