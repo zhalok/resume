@@ -118,6 +118,22 @@ def get_section_renderers(data, latex):
 
             latex.append(r"\vspace{2pt}")
 
+    def render_awards():
+        awards = data.get("awards", [])
+        if awards:
+            latex.append(r"\section*{Awards}")
+            for award in awards:
+                if award.get("show") == False:
+                    continue
+                latex.append(r"\textbf{%s}\\" % award.get("title", ""))
+                awarder = award.get("awarder", "")
+                if awarder:
+                    latex.append(r"\small Issued by %s\\" % awarder)
+                assoc = award.get("associatedWith", "")
+                if assoc:
+                    latex.append(r"\small Associated with %s\\" % assoc)
+            latex.append(r"\vspace{2pt}")
+
     def render_publications():
         publications = data.get("publications", [])
         if publications:
@@ -168,6 +184,7 @@ def get_section_renderers(data, latex):
         "skills": render_skills,
         "projects": render_projects,
         "certificates": render_certificates,
+        "awards": render_awards,
         "publications": render_publications,
         "education": render_education
     }

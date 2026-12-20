@@ -1,5 +1,5 @@
 {
-  "fields_to_show": ["skills", "education", "work","publications", "certificates"],
+  "fields_to_show": ["skills", "education", "work","publications","awards"],
   "fields_to_show_portfolio": [
     "summary",
     "skills",
@@ -7,6 +7,7 @@
     "work",
     "publications",
     "certificates",
+    "awards",
     "blogs",
     "projects"
   ],
@@ -37,8 +38,8 @@
         "Built AI call center service handling nearly 80 percent of customer calls",
         "Migrated legacy ExpressJS services to clean layered architecture with NestJS",
         "Enhanced RBAC restriction with real-time access revoking",
-        "Enhanced notification system from poll based to real-time push based",
-        "Improved MongoDB query performance by around 60 percent",
+        "Architected async workflows with Amazon SQS + Lambda",
+        "Improved MongoDB query performance by around 66 percent",
         "Mitigated production incidents and fixed root causes"
       ]
     },
@@ -46,10 +47,10 @@
       "name": "PropertyFinder",
       "position": "Software Engineer",
       "startDate": "2024-10-01",
-      "endDate": "2025-10-31",
+      "endDate": "2025-04-31",
       "highlights": [
-        "Fixed production incident root cause that impacted high end clients",
-        "Recovered accidentally wiped out production data from secondary database",
+        "Fixed production incident root causes",
+        "Recovered data production loss",
         "Fixed data inconsistencies during migration",
         "Modernized legacy services with AWS ECS, SQS, Lambda and Kinesis",
         "Worked closely with data and customer support team to prevent and mitigate data issues in production"
@@ -58,8 +59,8 @@
     {
       "name": "Learnyx AI",
       "position": "Fullstack Engineer",
-      "startDate": "2023-10-01",
-      "endDate": "2025-02-01",
+      "startDate": "2023-09-01",
+      "endDate": "2024-10-31",
       "highlights": [
         "Architected end to end solution for AI driven quiz application",
         "Built UI, REST APIs and Async workers",
@@ -145,6 +146,22 @@
       "title": "System Design Storytelling Part-1: The Journey of OSI Model",
       "summary": "Welcome to the System Design Storytelling series, in this series we will talk about different concepts of fundamental computer science by explaining a simple story. In todays episode we will explain how the communication protocols came into existence. So let’s get started ->",
       "link": "https://medium.com/python-in-plain-english/why-single-thread-over-multithread-cb3eae04ab4f"
+    }
+  ],
+  "awards": [
+    {
+      "title": "18th (Globally) at Violence Inciting Text Detection (VITD) task",
+      "awarder": "BLP Workshop @ EMNLP 2023",
+      "associatedWith": "Shahjalal University of Science and Technology"
+    },
+    {
+      "title": "4th Position at Orbitax SUST SWE Technovent",
+      "awarder": "Orbitax, Brainstation 23 and SUST SWE Society",
+      "associatedWith": "Shahjalal University of Science and Technology"
+    },
+    {
+      "title": "Champion at HackNSU season 4",
+      "awarder": "NSU ACM Student Chapter"
     }
   ],
   "certificates": [

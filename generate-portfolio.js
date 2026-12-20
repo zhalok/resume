@@ -151,6 +151,19 @@ const certificatesHtml = fieldsToShow.has('certificates')
       .join('\n')
   : '';
 
+// --- awards ---
+const awardsHtml = fieldsToShow.has('awards')
+  ? (resume.awards || [])
+      .filter(shown)
+      .map(
+        (a) => `    <div class="cert-item">
+      <h3>${esc(a.title)}</h3>
+      <div class="issuer">Issued by ${esc(a.awarder)}</div>
+${a.associatedWith ? `      <p>Associated with ${esc(a.associatedWith)}</p>\n` : ''}    </div>`
+      )
+      .join('\n')
+  : '';
+
 // --- blogs ---
 const blogsHtml = fieldsToShow.has('blogs')
   ? (resume.blogs || [])
@@ -235,6 +248,14 @@ ${publicationsHtml}
   <div class="wrap">
     <h2>Certificates</h2>
 ${certificatesHtml}
+  </div>
+</section>`,
+  awards: () =>
+    awardsHtml &&
+    `<section id="awards">
+  <div class="wrap">
+    <h2>Awards</h2>
+${awardsHtml}
   </div>
 </section>`,
   blogs: () =>
