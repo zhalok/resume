@@ -35,15 +35,16 @@
       "startDate": "2025-04-01",
       "highlights": [
         "Built tools for internal system testing, monitoring and tracing",
-        "Improved database performance",
+        "Traced MongoDB performance issue",
 
-        "Managed Amazon ECS task definitions for high availability and auto-scaling of containers",
+        "Managed application tier in AWS ECS Fargate + ALB",
         "Managed application container images in Amazon ECR",
-        "Managed AWS infrastructure as code using **CloudFormation**",
+        "Managed AWS resource creation using **CloudFormation**",
         
         "Automated deployment with **Codepipeline**",
         "Configured Route 53 DNS records for routing traffic to AWS resources",
-        "Deployed static front-end app in **Cloudfront** for edge caching",
+        "Hosted static web tier in S3 and served with Cloudfront edge caching",
+  
 
         "Built **Grafana** dashboards for visualizing and exporting metrics, logs and traces from multiple sources",
         "Set alerts for detecting downtimes and failures upfront",
@@ -53,7 +54,6 @@
         "Writen unit tests to ensure code reliability",
         "Automated build check, unit test check in continious integration pipeline",
 
-        "Conducted spec driven development for AI assisted coding",
         "Managed SDLC with isolated dev, stage and production environments"
       ]
     },
@@ -64,20 +64,14 @@
       "endDate": "2025-10-31",
       "highlights": [
         "Maintained reliability and performance of **Golang based miroservices** ",
-        "Ingested event logs into **Opensearch** (AWS managed elasticsearch)",
-        "Applied distributed tracing between microservices using **OpenTelemetry**",
+        "Ingested data change events into **Opensearch** (AWS managed elasticsearch)",
 
         "Worked as **on-call engineer** to fix production incidents",
-        "**Fixed root cause** of critical production incidents across multiple services using metrics, logs, and traces from **Grafana**",
+        "**Fixed root cause** of critical production incidents across microservices",
         "Conducted **Load Testing** and built dashboards to observe the performance metrics under high stress",
-        "Deployed and managed containerized application in **AWS ECS**",
+        "Managed application in AWS ECS Fargate + ALB",
         "Managed CI/CD pipeline using **Github Actions**",
-        "Managed infrastructure resources as code with **AWS Cloudformation**",
-
-        "Followed standard SDLC practices",
-        "Written **unit tests** to ensure code reliability",
-        "Configured alerts in **Grafana** with **Slack** integration for real-time notification on any potential dincident",
-        "Used **Windsurf** for studying legacy codebases efficiently"
+        "Managed AWS resources as code with **AWS Cloudformation**"
       ]
     },
     {
@@ -194,21 +188,21 @@
       "summary": "Learned about diagnosing and tuning MongoDB performance using database tooling"
     },
     {
-      "name": "Fundamentals of Operating Systems",
+      "name": "Fundamentals of Operating Systems by Hussein Nasser",
       "url": "https://www.udemy.com/certificate/UC-ff0d44a3-8917-40cd-aef9-a01e258aee49/",
       "issuer": "Udemy",
       "summary": "Learned about Process structure, Memory managment, CPU cycles, I/O management"
     },
     {
-      "name": "Fundamentals of Network Engineering",
+      "name": "Fundamentals of Network Engineering by Hussein Nasser",
       "url": "https://www.udemy.com/certificate/UC-0a49d23e-036a-4c80-ad5a-410ccb877ebb/",
       "issuer": "Udemy",
       "summary": "Learned about under the hood mechanisms of network protocols"
     },
     {
-      "name": "Fundamentals of Database Engineering",
+      "name": "Fundamentals of Database Engineering by Hussein Nasser",
       "url": "https://www.udemy.com/certificate/UC-afe8cbda-1420-4cca-a833-aed013e7a6e2/",
-      "show": false,
+      "show": true,
       "issuer": "Udemy",
       "summary": "Learned about ACID, Data organization, Indexing, Partitioning, Sharding, Concurrency control, Replication, Sharding, Paritioning etc"
     },
@@ -312,7 +306,7 @@
         "Built grafana dashboard for visualizing prometheus metrics",
         "Simulated stress using pgbench",
         "Demo: https://youtu.be/w2OCn0X3bRw",
-        "Github: https://bit.ly/4y8AFXX"
+        "Github: https://github.com/zhalok/PostgreSPECTOR"
       ]
     },
     {
@@ -332,7 +326,7 @@
         "Extracted docker logs using promtail and pushed to loki",
         "Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source",
         "Demo: https://youtu.be/sifxPdFs2AE",
-        "Github: https://bit.ly/4y8AL1L"
+        "Github: https://github.com/zhalok/obstainer"
       ]
     },
     {
@@ -343,8 +337,8 @@
       "contributions": [
         "Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)",
         "Collected CPU usage, Memory usage, Network usage using cAdvisor",
-        "Benchmark results: https://bit.ly/3V6UUr9",
-        "Github: https://bit.ly/4xMsr7q"
+        "Benchmark results: https://python.plainenglish.io/why-single-thread-over-multithread-cb3eae04ab4f?gi=a958271e1d14",
+        "Github: https://github.com/zhalok/data-stores-python"
       ]
     },
     {
@@ -361,10 +355,10 @@
     },
     {
       "name": "Go Http From Scratch System Calls",
-      "show": false,
+      "show": true,
       "description": "HTTP server implemented from raw sockets and system calls in Go, without the net/http package.",
       "stack": ["Golang", "Syscalls", "OSSignals", "Sockets"],
-      "contributions": ["Github: https://bit.ly/4z6JOBb"]
+      "contributions": ["Github: https://github.com/zhalok/go-http-from-scratch-system-calls"]
     },
     {
       "name": "AI Product Search",

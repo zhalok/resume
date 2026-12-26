@@ -32,40 +32,32 @@ Bachelors of Science in Computer Science\\
 \textit{2025-04-01 -- Present}
 \begin{itemize}
 \item Built tools for internal system testing, monitoring and tracing
-\item Improved database performance
-\item Containerized and deployed applications to \textbf{AWS ECS}
-\item Used \textbf{AWS ECR} for managint container images
-\item Managed AWS infrastructure as code using \textbf{CloudFormation}
+\item Traced MongoDB performance issue
+\item Managed application tier in AWS ECS Fargate + ALB
+\item Managed application container images in Amazon ECR
+\item Managed AWS resource creation using \textbf{CloudFormation}
 \item Automated deployment with \textbf{Codepipeline}
-\item Configured Route 53 DNS records for routing traffic to cloudfront distribution
-\item Configured Route 53 DNS records for routing traffic to AWS ALB-backed ECS services
-\item Managed TLS certificates with \textbf{AWS Certificate Manager}
-\item Deployed static front-end app in \textbf{Cloudfront} for edge caching
+\item Configured Route 53 DNS records for routing traffic to AWS resources
+\item Hosted static web tier in S3 and served with Cloudfront edge caching
 \item Built \textbf{Grafana} dashboards for visualizing and exporting metrics, logs and traces from multiple sources
 \item Set alerts for detecting downtimes and failures upfront
 \item Investigated incidents and fixed root causes based on \textbf{Logs traces and application event}
 \item Conducted load testing to ensure system reliability at scale before releasing to production
 \item Writen unit tests to ensure code reliability
 \item Automated build check, unit test check in continious integration pipeline
-\item Conducted spec driven development for AI assisted coding
 \item Managed SDLC with isolated dev, stage and production environments
 \end{itemize}
 \textbf{PropertyFinder} \hfill \textit{Software Engineer}\\
 \textit{2024-10-01 -- 2025-10-31}
 \begin{itemize}
 \item Maintained reliability and performance of \textbf{Golang based miroservices} 
-\item Ingested event logs into \textbf{Opensearch} (AWS managed elasticsearch)
-\item Applied distributed tracing between microservices using \textbf{OpenTelemetry}
+\item Ingested data change events into \textbf{Opensearch} (AWS managed elasticsearch)
 \item Worked as \textbf{on-call engineer} to fix production incidents
-\item \textbf{Fixed root cause} of critical production incidents across multiple services using metrics, logs, and traces from \textbf{Grafana}
+\item \textbf{Fixed root cause} of critical production incidents across microservices
 \item Conducted \textbf{Load Testing} and built dashboards to observe the performance metrics under high stress
-\item Deployed and managed containerized application in \textbf{AWS ECS}
+\item Managed application in AWS ECS Fargate + ALB
 \item Managed CI/CD pipeline using \textbf{Github Actions}
-\item Managed infrastructure resources as code with \textbf{AWS Cloudformation}
-\item Followed standard SDLC practices
-\item Written \textbf{unit tests} to ensure code reliability
-\item Configured alerts in \textbf{Grafana} with \textbf{Slack} integration for real-time notification on any potential dincident
-\item Used \textbf{Windsurf} for studying legacy codebases efficiently
+\item Managed AWS resources as code with \textbf{AWS Cloudformation}
 \end{itemize}
 \textbf{Learnyx AI} \hfill \textit{Fullstack Engineer}\\
 \textit{2023-10-01 -- 2025-02-01}
@@ -95,7 +87,7 @@ Observability toolkit for PostgreSQL that exposes execution stats and container 
 \item Built grafana dashboard for visualizing prometheus metrics
 \item Simulated stress using pgbench
 \item Demo: https://youtu.be/w2OCn0X3bRw
-\item Github: https://bit.ly/4y8AFXX
+\item Github: https://github.com/zhalok/PostgreSPECTOR
 \end{itemize}
 \small Tech: \small{Golang}, \small{Prometheus}, \small{Grafana}, \small{PostgreSQL}, \small{Loki}, \small{Promtail}, \small{Docker}\\
 \textbf{Obstainer}\\
@@ -105,31 +97,41 @@ Lightweight container observability tool that reads metrics straight from cgroup
 \item Extracted docker logs using promtail and pushed to loki
 \item Built grafana dashboards for visualizing metrics from prometheus and logs from loki data source
 \item Demo: https://youtu.be/sifxPdFs2AE
-\item Github: https://bit.ly/4y8AL1L
+\item Github: https://github.com/zhalok/obstainer
 \end{itemize}
 \small Tech: \small{Golang}, \small{Grafana}, \small{Prometheus}, \small{Docker}, \small{Loki}, \small{Promtail}\\
-\textbf{Python TCP Server}\\
+\textbf{Sync vs Async I/O Bechmarking for In-Memory Data Store}\\
 Experiments comparing TCP server I/O models (thread-per-connection, non-blocking, event-driven) under load.
 \begin{itemize}
 \item Built simple key-value data store using raw TCP socket using different communication architectures (single threaded, multi-threaded, single threaded event-driven)
 \item Collected CPU usage, Memory usage, Network usage using cAdvisor
-\item Benchmark results: https://bit.ly/3V6UUr9
-\item Github: https://bit.ly/4xMsr7q
+\item Benchmark results: https://python.plainenglish.io/why-single-thread-over-multithread-cb3eae04ab4f?gi=a958271e1d14
+\item Github: https://github.com/zhalok/data-stores-python
 \end{itemize}
 \small Tech: \small{Python}, \small{Socket}, \small{System Calls}, \small{Docker}\\
+\textbf{Go Http From Scratch System Calls}\\
+HTTP server implemented from raw sockets and system calls in Go, without the net/http package.
+\begin{itemize}
+\item Github: https://github.com/zhalok/go-http-from-scratch-system-calls
+\end{itemize}
+\small Tech: \small{Golang}, \small{Syscalls}, \small{OSSignals}, \small{Sockets}\\
 \vspace{2pt}
 \section*{Certifications}
 \textbf{AWS Certified Cloud Practitioner}\\
 \small AWS\\
 \small https://www.credly.com/badges/201260d3-12e0-4d22-a49f-4e64d68b348e\\
 \textit{Deep dive on AWS services}\\
-\textbf{Fundamentals of Operating Systems}\\
+\textbf{Fundamentals of Operating Systems by Hussein Nasser}\\
 \small Udemy\\
 \small https://www.udemy.com/certificate/UC-ff0d44a3-8917-40cd-aef9-a01e258aee49/\\
 \textit{Learned about Process structure, Memory managment, CPU cycles, I/O management}\\
-\textbf{Fundamentals of Network Engineering}\\
+\textbf{Fundamentals of Network Engineering by Hussein Nasser}\\
 \small Udemy\\
 \small https://www.udemy.com/certificate/UC-0a49d23e-036a-4c80-ad5a-410ccb877ebb/\\
 \textit{Learned about under the hood mechanisms of network protocols}\\
+\textbf{Fundamentals of Database Engineering by Hussein Nasser}\\
+\small Udemy\\
+\small https://www.udemy.com/certificate/UC-afe8cbda-1420-4cca-a833-aed013e7a6e2/\\
+\textit{Learned about ACID, Data organization, Indexing, Partitioning, Sharding, Concurrency control, Replication, Sharding, Paritioning etc}\\
 \vspace{2pt}
 \end{document}
